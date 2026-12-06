@@ -7,7 +7,8 @@
     "build": "vite build client",
     "preview": "vite preview client",
     "server": "node server/index.js",
-    "start": "npm run build && node server/index.js"
+    "start": "npm run build && node server/index.js",
+    "test": "node --test shared/**/*.test.mjs"
   },
   "dependencies": {
     "three": "0.128.0",
